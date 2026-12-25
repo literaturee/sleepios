@@ -1,0 +1,9 @@
+{
+  "name": "Sleep Otimização",
+  "short_name": "Sleep Otimização",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [{"src": "/assets/sleep-sensi-logo.png", "sizes": "256x256", "type": "image/png", "purpose": "any maskable"}]
+}
